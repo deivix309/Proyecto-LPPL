@@ -9,6 +9,14 @@
 /****************************************************** Constantes generales */
 #define TRUE  1
 #define FALSE 0
+/************************************* Constantes simbólicas de la Parte II */
+#define TALLA_TIPO_SIMPLE 1
+#define TALLA_SEGENLACES  2
+/************************ Estructura para sintetizar parámetros de funciones */
+typedef struct lparam {
+    int ref;
+    int talla;
+} LPARAM;
 /************************************* Variables externas definidas en el AL */
 extern int yylex();
 extern int yyparse();
@@ -21,6 +29,7 @@ extern void yyerror(const char * msg) ;   /* Tratamiento de errores          */
 
 extern int verbosidad;                   /* Flag si se desea una traza       */
 extern int numErrores;              /* Contador del numero de errores        */
+extern int verTdS;                           /* Flag para mostrar la TdS     */
 
 #endif  /* _HEADER_H */
 /*****************************************************************************/
